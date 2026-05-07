@@ -1,0 +1,185 @@
+﻿<!doctype html>
+<html>
+          <head>
+                    <meta charse="utf-8" />
+                    <title>Igualdad de Género</title>
+          </head>
+	<body>
+	<table border="0" >
+		<tr>
+			<td><h1>  IGUALDAD DE GÉNERO (Estereotipos) </h1></td>
+			<td><img src="imagenes/logo.png" alt="imagen" width="100"></td>
+		</tr>
+		<tr>
+				<td colspan="2">La igualdad de género es un principio fundamental que busca que todas las personas, sin importar si son mujres u hombres, tengan los mismos derechos, oportunidades y responsabilidades.
+Sin embargo, a lo largo de la historia han existido estereotipos de género que limitan el desarrollo personal y social.</td>
+		</tr>
+		<tr>
+			<td colspan="2"><h3>Esto incluye:</h3></td>
+		</tr>
+		<tr>
+			<td colspan="2">
+		<ol>
+                        		<li>.Acceso a la educación </li>
+                        		<li> Igualdad salarial</li>
+                        		<li>Participación en decisiones importantes </li>
+                         		<li> Respeto y trato justo </li>
+                 		</ol>
+			</td>
+		</tr>
+		<tr>
+				<td colspan="2">
+					<audio controls src="audivideos/audio1.mp3">
+					Audio no soportado 
+					</audio>
+				</td>
+		</tr>
+		<tr>
+			<td colspan="2"><img src="imagenes/imagen1.jpg" alt="imagen" width="300"></td>
+		</tr>
+		<tr>
+			<td colspan="2"><h2>Factores influyentes en la formación de la igualdad de género</h2></td>
+		</tr>
+		<tr>
+			<td colspan="2">-Igualdad de derechos: Hombres y mujeres son iguales ante la ley, con los mismos deberes y oportunidades en la vida pública y privada..</td>
+		</tr>
+		<tr>
+			<td colspan="2">-Empoderamiento: Implica reconocer y valorar la diversidad, garantizando que los intereses y necesidades de ambos géneros sean considerados..</td>
+		</tr>
+		<tr>
+			<td colspan="2">-No discriminación: Busca eliminar brechas de género en educación, salud, trabajo y participación política..</td>
+		</tr>
+		<tr>
+			<td colspan="2">-Corresponsabilidad: Distribución equitativa de las tareas domésticas y de cuidado, rompiendo estereotipos tradicionales..</td>
+		</tr>
+		<tr>
+			<td colspan="2"><img src="imagenes/imagen3.webp" alt="imagen" width="300"></td>
+		</tr>
+		<tr>
+			<td colspan="2"><h2>  ESTEREOTIPOS</h2></td>
+		</tr>
+		<tr>
+				<td colspan="2">Un estereotipo de género es una visión generalizada o una idea preconcebida sobre los atributos o las características, o los papeles que poseen o deberían poseer o desempeñar las mujeres y los hombres.</td>
+		</tr>
+		<tr>
+			<td colspan="2"><h3> Ejemplos comunes:</h3></td>
+		</tr>
+		<tr>
+			<td colspan="2">-Las mujeres deben ser delicadas y cuidar el hogar.</td>
+		</tr>
+		<tr>
+			<td colspan="2">-Los hombres no deb llorar.</td>
+		</tr>
+		<tr>
+			<td colspan="2">-Las niñas juegan con muñecas y los niños con carros.</td>
+		</tr>
+		<tr>
+			<td colspan="2">-Los hombres son mejor en ciencias y las mujeres en artes.</td>
+		</tr>
+		<tr>
+			<td colspan="2"><img src="imagenes/imagen5.jpg" alt="imagen" width="300"></td>
+		</tr>
+		<tr>
+			<td colspan="2"><h3> Los estereotipos de género general desigualdad por los siguientes factores:</h3></td>
+		</tr>
+		<tr>
+			<td colspan="2">-Limitan las oportunidades laborales.</td>
+		</tr>
+		<tr>
+			<td colspan="2">-Fomentan la discriminación.</td>
+		</tr>
+		<tr>
+			<td colspan="2">-Afectan la autoestima.</td>
+		</tr>
+		<tr>
+			<td colspan="2">-Impiden que las personas desarrollen todo su potencial.</td>
+		</tr>
+		<tr>
+			<td colspan="2"><img src="imagenes/imagen2.webp" alt="imagen" width="300"></td>
+		</tr>
+		<tr>
+			<td colspan="2"><h2>Romper estereotipos de género</h2></td>
+		</tr>
+		<tr>
+			<td colspan="2">-Tratar a las personas con respeto.</td>
+		</tr>
+		<tr>
+			<td colspan="2">-Evitar hacer comentarios basados en prejuicios.</td>
+		</tr>
+		<tr>
+			<td colspan="2">-Promover la igualdad en la escuela y en casa.</td>
+		</tr>
+		<tr>
+			<td colspan="2">-Reconocer que cada persona es única.</td>
+		</tr>
+		<tr>
+			<td colspan="2">-Apoyar a quienes desafian los roles tradicionales.</td>
+		</tr>
+		<tr>
+			<td colspan="2">
+				<video controls width="400" height="220">
+			<source src="audivideos/video.mp4" type="video/mp4">
+			Formato de video no soportado 
+				</video>
+			</td>
+			</tr>
+		<tr>
+			<td colspan="2"><h2>Conclusión</h2></td>
+		</tr>
+		<tr>
+			<td colspan="2">La igualdad de género es esencial para lograr para lograr una sociedad más justa e inclusiva. Romper con los estereotipos nos permite vivir en un mundo 
+donde todas las personas pueden ser libres, desarrollarse y alcanzar sus sueños sin limitaciomes. El cambio comienza con pequeñas acciones en nuestra vida diaria.</td>
+		</tr>
+		<tr>
+			<td colspan="2">
+			<hr>
+				<h1>¡Queremos conocer tu opinión!</h1>
+			<form action="#" method="post">
+				<p>Nombre: <input type="text" name="usuario"></p>
+				<p>Apellido paterno: <input type="text" name="AP" SIZE="30" maxlength="30"></p>
+				<p>Apellido materno: <input type="text" name="AM" SIZE="30" maxlength="30"></p>
+				<p>Selecciona tu edad: <input type="number" name="Edad" min="15" max="100" plaseholder="15-100"></p>
+
+				<p>Localidad:<input type="text" name="Localidad" SIZE="18" maxlenght="2"></p>
+				<p>Sexo: Hombre<input type="radio" name="Edad" name="sexo" value="h">
+					Mujer<input type="radio" name="Edad" name="sexo" value="m">
+					Otro:<input type="radio" name="Edad" name="sexo" value="otro"></p>
+				<p>Email:<input type="Email" name="correo" multiple></p>
+				<p>Escribe tus comentarios:</p>
+					<textarea id="comentarios" name="comentarios" rows="4" cols="50"
+						placeholder="Escribe aquí...">
+					</textarea>
+				<!--Boton enviar-->
+				<hr>
+				<p><input type="submit" value="Enviar"></p>
+				<!--Boton de borrar-->
+				<button type="reset">Borrar datos</button>
+			</form>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2"><h2>Referencias</h2></td>
+		</tr>
+		<tr>
+				<td colspan="2"><a href="https://www.ohchr.org/es/women/gender-stereotyping" style=color: blue;">https://www.ohchr.org/es/women/gender-stereotyping</a></td>
+		</tr>
+		<tr>
+				<td colspan="2"><a href="https://www.esneca.lat/blog/educar-en-igualdad-importancia/" style=color: blue;">https://www.esneca.lat/blog/educar-en-igualdad-importancia/</a></td>
+		</tr>
+		<tr>
+				<td colspan="2"><a href="https://unicla.edu.mx/noticias/conceptos-basicos-para-la-igualdad-de-genero/" style=color: blue;">https://unicla.edu.mx/noticias/conceptos-basicos-para-la-igualdad-de-genero/</a></td>
+		</tr>
+		<tr>
+				<td colspan="2"><a href="https://definicion.de/equidad-de-genero/" style=color: blue;">https://definicion.de/equidad-de-genero/</a></td>
+		</tr>
+		<tr>
+				<td colspan="2"><a href="https://www.tekmaneducation.com/igualdad-genero-educacion/" style=color: blue;">https://www.tekmaneducation.com/igualdad-genero-educacion/</a></td>
+		</tr>
+		<tr>
+				<td colspan="2"><a href="https://pjetam.gob.mx/estereotipos-de-genero/" style=color: blue;">https://pjetam.gob.mx/estereotipos-de-genero/</a></td>
+		</tr>
+		<tr>
+				<td colspan="2"><h3>Autor: Miriam Elizabeth Bautista Prado</h3></td>
+		</tr>
+</body>
+</html
